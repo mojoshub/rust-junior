@@ -1,0 +1,2 @@
+User number: 1
+AI Score: 7
